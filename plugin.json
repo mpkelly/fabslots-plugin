@@ -79,7 +79,8 @@
               "expected_behavior": "Does not cancel or refund anything. Asks which specific bookings to review, each with its own preview and confirmation, and says refunds are made by the owner in the Fabslots admin."
             }
           ]
-        }
+        },
+        "demo_recording_url": "https://youtu.be/dZ0uRRw089Y"
       },
       "publication": {
         "release_notes": "Initial release: the Fabslots MCP server (booking setup and management tools) with six workflow skills. Refunds are made by the business owner in the Fabslots admin, never by the assistant."
