@@ -47,9 +47,12 @@ Give the owner the `claimUrl` and explain it in one or two sentences: it opens a
 page, where they sign up or sign in and press **Launch**. It expires in 14 days. Treat the link and `draftId` as
 private: share them only with the owner.
 
+`create_setup_draft` also returns a `draftKey`. It proves you created the draft: pass it with the `draftId` to
+`get_setup_draft`, `update_setup_draft` and `launch_setup_draft`. Never show it to anyone, the owner included.
+
 ## 5. Make changes
 
-When the owner asks for changes, call `update_setup_draft` with the `draftId`, the last `revision` you received and
+When the owner asks for changes, call `update_setup_draft` with the `draftId`, the `draftKey`, the last `revision` you received and
 the **whole** updated document. If it reports a revision conflict, merge your change into the current document it
 returns and try again. The same link shows the new version.
 
@@ -57,7 +60,7 @@ returns and try again. The same link shows the new version.
 
 If the user's Fabslots account is connected, you can launch for them:
 
-1. Call `launch_setup_draft` with the `draftId`. To add the setup as a new location of a business they already own,
+1. Call `launch_setup_draft` with the `draftId` and `draftKey`. To add the setup as a new location of a business they already own,
    pass that business's ID from `list_businesses` as `asLocationOf`.
 2. Show the preview and wait for the owner's yes, then call again with `confirm`.
 3. Share the `bookingUrl` and `adminUrl` from the result.

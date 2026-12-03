@@ -42,7 +42,9 @@ Full guide: [Run bookings from ChatGPT or Claude](https://fabslots.app/guides/ru
   applies: staff see and change what they can in the admin, and View only connections can't change anything.
 - Fabslots keeps an activity log of each assistant action (tool, result, time, and a short summary for changes) for
   90 days, visible to the owner. What your assistant keeps from the conversation is up to its provider.
-- Setup tools work without signing in. A setup draft is stored privately for 14 days until you launch it.
+- Setup tools work without signing in. A setup draft is stored privately for 14 days until you launch it. Only the
+  assistant that created a draft (it holds the draft's private key) or the signed-in account that created it can read,
+  change or launch it through the connector; the owner reviews and launches it from the claim link.
 
 ## Safety
 

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "fabslots",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Set up online bookings for your business from chat, then run them: schedules, bookings, staff time off, class weeks and weekly reviews.",
   "extensions": {
     "com.openai": {
@@ -83,7 +83,7 @@
         "demo_recording_url": "https://youtu.be/dZ0uRRw089Y"
       },
       "publication": {
-        "release_notes": "Fixes installing the plugin in ChatGPT: the server now publishes its OAuth protected-resource metadata at /.well-known/oauth-protected-resource and OpenID Connect discovery at /.well-known/openid-configuration, so mixed-auth installs load their settings and can read the account email from UserInfo. Includes the Fabslots MCP server (booking setup and management tools) with six workflow skills. Refunds are made by the business owner in the Fabslots admin, never by the assistant."
+        "release_notes": "Setup drafts are now private to the assistant that created them: create_setup_draft returns a draftKey that get_setup_draft, update_setup_draft and launch_setup_draft require (or sign-in as the account that created the draft), so a draftId alone no longer opens a draft. Also publishes OAuth protected-resource metadata at /.well-known/oauth-protected-resource and OpenID Connect discovery for mixed-auth installs. Includes the Fabslots MCP server (booking setup and management tools) with six workflow skills. Refunds are made by the business owner in the Fabslots admin, never by the assistant."
       }
     }
   }
