@@ -1,5 +1,4 @@
 {
-  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "fabslots",
   "displayName": "Fabslots",
   "version": "1.0.3",
