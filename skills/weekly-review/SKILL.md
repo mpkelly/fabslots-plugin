@@ -1,6 +1,6 @@
 ---
 name: weekly-review
-description: Review how a Fabslots business is doing over a week, month or any period. Covers bookings, revenue, no-shows, cancellations, new and returning customers, busiest and quietest times, top services and staff, compared with the period before, with practical ideas to fill quiet times and win back lapsed customers. Use for "how was this week", "monthly summary", "which days are quiet" and "who hasn't been back".
+description: Review how a Fabslots business is doing over a week, month or any period. Covers bookings, revenue, no-shows, cancellations, new and returning customers, busiest and quietest times, top services, compared with the period before, with practical ideas to fill quiet times and win back lapsed customers. Use for "how was this week", "monthly summary", "which days are quiet" and "who hasn't been back".
 ---
 
 # Weekly review
@@ -21,7 +21,8 @@ Call `get_stats` with `fromDate`, `toDate` and `compare: true`.
 1. **Three to five headline numbers** with the change against the previous period: bookings, revenue, new customers,
    no-shows. Use the formatted money from the result.
 2. **Busiest and quietest** days and hours.
-3. **Top services and staff** by bookings or revenue.
+3. **Top services** by bookings or revenue. The stats are for the whole team: don't score, rank or compare
+   individual staff members.
 4. **One or two observations** grounded in the numbers, for example "Tuesday mornings were empty three weeks running."
    Don't speculate beyond the data.
 
